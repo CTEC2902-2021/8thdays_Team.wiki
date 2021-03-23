@@ -6,7 +6,7 @@ I work toghther with other two developers follow group leader to do the Programm
 
 **Responsibilities:**
 
-I will make the relevant content of Premier League, including the Premier League team score list, player goal list or assist list or the schedule, the score and so on.
+I will make the relevant content of Premier League, including the top 10 teams of Premier League, player goal list or assist list or the schedule, the score and so on.
 
 Also I will add a Video player and put some match highlights videos, and users can leave their comments.
 
