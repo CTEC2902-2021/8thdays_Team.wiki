@@ -13,7 +13,7 @@ Also I will add a Video player and put some match highlights videos, and users c
 At the same time, I will pay attention to communication with other developers. As members of our group all live close to each other, so we can often have face-to-face communication.
 
 
-Work I have done: 
+**Work I have done:** 
 
 SetUp a empty MVC project,
 Add ClubsController, SignInController
