@@ -1,1 +1,1 @@
-![Uml Class Diagram](https://drive.google.com/file/d/12LvhEO4Y7FigbGwVnOXeJO_EGK4H5TX_/view?usp=sharing)
+![](https://ftp.bmp.ovh/imgs/2021/05/e0be3638897bb8ef.png)
