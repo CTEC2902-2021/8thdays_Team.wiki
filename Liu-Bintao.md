@@ -9,7 +9,9 @@
 ## 4.I collected personal information of all players in 5 of the 10 teams for my team and compiled them so that developers can use this data
 
 # The use case diagram
-![](file:///C:/Users/27920/AppData/Local/Temp/WeChat%20Files/27e45d9e62a0f6cffb7e604e5a7b195.png)
+![](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/BintaoLIU-patch-1/0128de674c2c32cdf509792c7e39fff.png)
 
 # The ERD class diagram
-![](file:///C:/Users/27920/AppData/Local/Temp/WeChat%20Files/0128de674c2c32cdf509792c7e39fff.png)
+![](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/b463d2fef1b57fcf9a1111c3926c32068053bea1/Team%20player%20data%206-10.txt)
+
+# 
