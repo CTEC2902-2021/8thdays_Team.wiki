@@ -14,5 +14,5 @@
 # The ERD class diagram
 ![](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/BintaoLIU-patch-1/0128de674c2c32cdf509792c7e39fff.png)
 
-# Team player data 6-10
+# FootballTeam member data 6-10
 [https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/BintaoLIU-patch-1/Team%20player%20data%206-10.txt](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/BintaoLIU-patch-1/Team%20player%20data%206-10.txt)
