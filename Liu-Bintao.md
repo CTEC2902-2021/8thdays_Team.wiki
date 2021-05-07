@@ -9,9 +9,10 @@
 ## 4.I collected personal information of all players in 5 of the 10 teams for my team and compiled them so that developers can use this data
 
 # The use case diagram
-![](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/BintaoLIU-patch-1/0128de674c2c32cdf509792c7e39fff.png)
+![](8e9587298b2b52110c2430130989a88.png)
 
 # The ERD class diagram
-![](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/b463d2fef1b57fcf9a1111c3926c32068053bea1/Team%20player%20data%206-10.txt)
+![](https://github.com/DMU-CTEC2902-2021/8thdays_Team/blob/BintaoLIU-patch-1/0128de674c2c32cdf509792c7e39fff.png)
 
-# 
+# Team player data 6-10
+[Team player data 6-10.txt](Team player data 6-10.txt)
